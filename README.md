@@ -7,7 +7,7 @@ We built a binary classification model that predicts whether a customer will sub
 
 ## Live app
 
-**[Open the app](https://YOUR-APP-NAME.streamlit.app)** — enter a customer's details and click **Predict**.
+**[Open the app](https://44-bank-marketing-ml.streamlit.app)** — enter a customer's details and click **Predict**.
 
 The app (`app.py`) is built with Streamlit and loads the saved model `model.joblib`; it does not retrain the model.
 
